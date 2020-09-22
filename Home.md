@@ -14,3 +14,6 @@ Name | GitHub | Email
 --- | --- | ---
 Connor Lindsey | connorlindsey | cblindsey3@gmail.com
 Trevor Lane | trevorhere | trevoranthonylane@gmail.com
+
+# Status Reports
+1. [01](https://drive.google.com/file/d/1XaKrTN7srPCxcUkqi_2UR-KWoIKeAeTb/view?usp=sharing)
