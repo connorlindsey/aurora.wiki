@@ -1,4 +1,5 @@
-Welcome to the career-platform wiki!
+# Overview
+Career coaches have a hard time scaling their business due to time constraints. This project will enable career coaches to scale their services through software. The platform will include features such as learning experiences, personalized aptitude assessments, and coaching session booking.
 
 # Deliverables
 1. Organization Chart and Roles Document
