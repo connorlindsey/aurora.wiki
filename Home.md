@@ -16,5 +16,5 @@ Connor Lindsey | connorlindsey | cblindsey3@gmail.com
 Trevor Lane | trevorhere | trevoranthonylane@gmail.com
 
 # Status Reports
-1. [01](https://drive.google.com/file/d/1XaKrTN7srPCxcUkqi_2UR-KWoIKeAeTb/view?usp=sharing)
-2. [02](https://drive.google.com/file/d/1Zh0mhFPiwavn0sm2Wsxi-_kh3bAW5MXu/view?usp=sharing)
+1. [09/26](https://drive.google.com/file/d/1XaKrTN7srPCxcUkqi_2UR-KWoIKeAeTb/view?usp=sharing)
+2. [10/03](https://drive.google.com/file/d/1Zh0mhFPiwavn0sm2Wsxi-_kh3bAW5MXu/view?usp=sharing)
