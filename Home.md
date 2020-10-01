@@ -2,7 +2,7 @@
 TBD
 
 # Deliverables
-1. Organization Chart and Roles Document
+1. [Organization Chart and Roles Document](https://github.com/connorlindsey/aurora/wiki/Organization-Chart)
 2. Requirements Document
 3. Pert and Gantt Charts
 4. Architecture and Design Document
@@ -17,3 +17,4 @@ Trevor Lane | trevorhere | trevoranthonylane@gmail.com
 
 # Status Reports
 1. [01](https://drive.google.com/file/d/1XaKrTN7srPCxcUkqi_2UR-KWoIKeAeTb/view?usp=sharing)
+2. [02](https://drive.google.com/file/d/1Zh0mhFPiwavn0sm2Wsxi-_kh3bAW5MXu/view?usp=sharing)
