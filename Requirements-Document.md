@@ -24,8 +24,9 @@
 # Out of Scope
 1. Multiple clients
     * Although the frontend is relatively simple and we'd like to offer more clients (web app, mobile, browser extension, etc.), we will stick with a web app because it is the simplest to develop for. As we're using React, we can reuse a large amount of our code base in the future on say a mobile version of the app. 
-2. Advanced tracking and analytics (Stretch goal)
+1. Advanced tracking and analytics (Stretch goal)
     * If all other requirements are completed, we would like to explore other ways to visualize completed activities and trends to provide more insights to users.
+1. Sentry error and exception handling (Stretch goal) 
 
 # Milestones
 ## November Demo
