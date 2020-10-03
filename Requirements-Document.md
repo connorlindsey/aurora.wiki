@@ -11,6 +11,8 @@
     * Payment information, especially in the case of subscriptions, will be synced to the user, which may impact permissions in the app if we have tiered subscriptions or otherwise restrict access to features.
 1. Notification system
     * One of of the following to remind users of their daily tracked activities: Push notifications, SMS, or email. 
+1. Landing page
+    * Set up a landing page to collect emails and promote the app before launch. 
 
 ## Non-Feature Requirements
 1. Simple Development Environment
@@ -30,6 +32,7 @@
 
 # Milestones
 ## November Demo
+1. Landing page
 1. CRUD activities and tracking
     * The basic UI interactions work
 1. Architecture
