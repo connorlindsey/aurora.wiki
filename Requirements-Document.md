@@ -23,12 +23,14 @@
 1. Postgresql database
     * We'd like to learn more about Postgres and are choosing it as our datastore primarily for this reason.
 
-# Out of Scope
+# Out of Scope - Stretch Goals
 1. Multiple clients
     * Although the frontend is relatively simple and we'd like to offer more clients (web app, mobile, browser extension, etc.), we will stick with a web app because it is the simplest to develop for. As we're using React, we can reuse a large amount of our code base in the future on say a mobile version of the app. 
-1. Advanced tracking and analytics (Stretch goal)
+1. Advanced tracking and analytics
     * If all other requirements are completed, we would like to explore other ways to visualize completed activities and trends to provide more insights to users.
-1. Sentry error and exception handling (Stretch goal) 
+1. Sentry error and exception handling
+1. Theming
+    * Allows users to select a light/dark theme and one of several primary colors
 
 # Milestones
 ## November Demo
