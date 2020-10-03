@@ -3,7 +3,7 @@ TBD
 
 # Deliverables
 1. [Organization Chart and Roles Document](https://github.com/connorlindsey/aurora/wiki/Organization-Chart)
-2. Requirements Document
+2. [Requirements Document](https://github.com/connorlindsey/aurora/wiki/Requirements-Document)
 3. Pert and Gantt Charts
 4. Architecture and Design Document
 5. Testing Document
