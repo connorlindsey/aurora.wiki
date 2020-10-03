@@ -27,3 +27,14 @@
 2. Advanced tracking and analytics (Stretch goal)
     * If all other requirements are completed, we would like to explore other ways to visualize completed activities and trends to provide more insights to users.
 
+# Milestones
+## November Demo
+1. CRUD activities and tracking
+    * The basic UI interactions work
+1. Architecture
+    * The app is easy to develop locally, is tested with our CI/CD, and is hosted (frontend, backend, and database)
+1. User accounts
+
+## December Demo
+1. Billing
+1. Notification System
