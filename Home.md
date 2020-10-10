@@ -4,7 +4,7 @@ A minimalist app to track goal completion over months and years. Users create ai
 # Deliverables
 1. [Organization Chart and Roles Document](https://github.com/connorlindsey/aurora/wiki/Organization-Chart)
 2. [Requirements Document](https://github.com/connorlindsey/aurora/wiki/Requirements-Document)
-3. Pert and Gantt Charts
+3. [Pert and Gantt Charts](https://github.com/connorlindsey/aurora/wiki/Pert-and-Gantt-Charts)
 4. Architecture and Design Document
 5. Testing Document
 6. Final Presentation
