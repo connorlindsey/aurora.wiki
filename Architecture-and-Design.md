@@ -21,7 +21,7 @@ The client will exist as a GUI that the user can interact with. The client will 
 - Manage notification settings. 
 
 ## Data Design Strategy
-Our data design strategy can be simplified in three words; domain driven design. Our overarching strategy for this application is to create a robust and useful app that provides value with little need for continued input. Data design driven by the domain we are modelling will keep us in line with our goal of robustness. With this being said, we currently have plans to model the following:
+Our data design strategy can be simplified in three words; domain driven design. Our overarching strategy for this application is to create a robust and useful app that provides value with little need for continued input. Data design driven by the domain we are modelling will keep us in line with our goal of robustness. With this being said, we currently have plans to model the following domains:
 - Users
 - Aims
 
