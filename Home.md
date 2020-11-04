@@ -22,3 +22,4 @@ Trevor Lane | trevorhere | trevoranthonylane@gmail.com
 4. [10/17](https://drive.google.com/file/d/1EVulkb3xTjvYlNXKl1haOFGpdN3YcSD8/view?usp=sharing)
 5. [10/24](https://drive.google.com/file/d/1NVfRolg7XJqRPN67NvBWLoMhJPHS3QiR/view?usp=sharing)
 6. [10/31](https://drive.google.com/file/d/1yZfGp5owzIVbRh8xvKdtVusomxcijxA2/view?usp=sharing)
+7. [11/07](https://drive.google.com/file/d/1fDnt3bFB6S7Vu4orsHkBEbDnAGkeFxub/view?usp=sharing)
