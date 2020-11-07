@@ -7,7 +7,8 @@ A minimalist app to track goal completion over months and years. Users create ai
 3. [Pert and Gantt Charts](https://github.com/connorlindsey/aurora/wiki/Pert-and-Gantt-Charts)
 4. [Architecture and Design Document](https://github.com/connorlindsey/aurora/wiki/Architecture-and-Design)
 5. [Testing Document](https://github.com/connorlindsey/aurora/wiki/Testing-Document)
-6. Final Presentation
+6. [Code Review](https://github.com/connorlindsey/aurora/wiki/Code-Review)
+7. Final Presentation
 
 # Team
 Name | GitHub | Email
