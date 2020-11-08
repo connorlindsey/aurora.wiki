@@ -1,5 +1,5 @@
 ## Application Purpose
-A minimalist app to track goal completion over months and years. Users create aims (exercise, read, etc.) and track whether they completed them or not each day. The app is purposefully simple so that we can practice building a robust infrastructure around it (both technically and business-wise).
+A minimalist app to track goal completion over months and years. Users create aims (exercise, read, etc.) and track whether they completed them or not each day.
 
 ## Summary of Architecture
 Our application can be divided into two main components. First, the client will be a javascript based web application. We’ll use HTML, CSS, Javascript and a number of additional libraries (React.js, Next.js) to build the client.  Second, the server will be a Node.js web server. These two components will interact with each other via a REST Web API. 
@@ -21,7 +21,7 @@ The client will exist as a GUI that the user can interact with. The client will 
 - Manage notification settings. 
 
 ## Data Design Strategy
-Our data design strategy can be simplified in three words; domain driven design. Our overarching strategy for this application is to create a robust and useful app that provides value with little need for continued input. Data design driven by the domain we are modelling will keep us in line with our goal of robustness. With this being said, we currently have plans to model the following domains:
+Our data design strategy can be simplified in three words; domain driven design. Our overarching strategy for this application is to create a robust and useful app that provides value with little need for continued input. Data design driven by the domain we are modeling will keep us in line with our goal of robustness. With this being said, we currently have plans to model the following domains:
 - Users
 - Aims
 
