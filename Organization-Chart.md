@@ -1,6 +1,6 @@
 # Organization Chart
 
-![Org Chart](https://user-images.githubusercontent.com/12838032/93885337-43769300-fca1-11ea-90e9-471643e28211.png)
+![Org Chart](https://user-images.githubusercontent.com/12838032/98470147-20486a00-21a1-11eb-8707-0c011250b8b2.png)
 
 # Roles
 Because we are a small team, we will have less clearly defined roles and each do more fullstack work. 
