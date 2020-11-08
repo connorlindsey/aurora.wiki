@@ -1,5 +1,5 @@
 # Overview
-A minimalist app to track goal completion over months and years. Users create aims (exercise, read, etc.) and track whether they completed them or not each day. The app is purposefully simple so that we can practice building a robust infrastructure around it (both technically and business-wise).
+A minimalist app to track goal completion over months and years. Users create aims (exercise, read, etc.) and track whether they completed them or not each day. Additional features include billing and notifications.
 
 # Deliverables
 1. [Organization Chart and Roles Document](https://github.com/connorlindsey/aurora/wiki/Organization-Chart)
