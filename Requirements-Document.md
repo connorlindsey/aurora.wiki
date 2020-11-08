@@ -18,7 +18,7 @@
 1. Simple Development Environment
     * Runs frontend, backend, and database locally via Docker for easy development and consistent environment.
 1. Testing and QA
-    * Unit and E2E tests using Jest and Cypress. Tests focus on complex interactions or vital 
+    * Unit and E2E tests using Jest and Cypress. Tests focus on complex interactions or vital components
     * Run tests using CI tool (most likely GitHub Actions) on each pull request.
 1. Postgresql database
     * We'd like to learn more about Postgres and are choosing it as our datastore primarily for this reason.
